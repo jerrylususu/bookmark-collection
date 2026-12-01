@@ -1,3 +1,4 @@
+- [我尝试用FPGA重新造了一整台红白机](https://coderemixer.com/2026/11/29/rewrite-nes-on-a-chip) #read
 - [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing) #read
 - [When in doubt, flail about](https://www.seangoedecke.com/when-in-doubt-flail-about/) #read
 - [Java4Shell: Write once, RCE everywhere](https://calif.io/java4shell) #read#security
