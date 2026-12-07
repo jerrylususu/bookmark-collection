@@ -1,3 +1,4 @@
+- [LLM UI Smells](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) #guide
 - [我尝试用FPGA重新造了一整台红白机](https://coderemixer.com/2026/11/29/rewrite-nes-on-a-chip) #read
 - [The Math Behind Counter-Strike Surfing](https://healeycodes.com/the-math-behind-counter-strike-surfing) #read
 - [When in doubt, flail about](https://www.seangoedecke.com/when-in-doubt-flail-about/) #read
