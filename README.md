@@ -1,3 +1,4 @@
+- [我将靠这个小便池设计冲击诺贝尔奖](https://coderemixer.com/2026/12/11/urinal-design-with-local-symmetry-breaking) #read
 - [一支学生团队是如何进行技术选型与产品设计的？ —— 福 uu 重构历程回顾 - 宝硕博客](https://blog.baoshuo.ren/post/fzuhelper-refactor/) #read
 - [LLM UI Smells](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) #guide
 - [我尝试用FPGA重新造了一整台红白机](https://coderemixer.com/2026/11/29/rewrite-nes-on-a-chip) #read
