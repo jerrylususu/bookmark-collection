@@ -1,3 +1,4 @@
+- [我在杭州吃过的 32 家最好吃的店 - Tw93](https://tw93.fun/2026-12-14/hangzhou-food.html) #read
 - [为什么复杂场景最终还是会长出多个常驻 Agent](https://jolestar.com/why-complex-scenarios-grow-persistent-agents/) #read#agent
 - [Software factories should have a low output volume](https://www.seangoedecke.com/software-factories-should-have-a-low-output-volume/) #read
 - [我将靠这个小便池设计冲击诺贝尔奖](https://coderemixer.com/2026/12/11/urinal-design-with-local-symmetry-breaking) #read
