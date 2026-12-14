@@ -1,3 +1,4 @@
+- [AI cyberattacks will be good for software engineers](https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/) #read
 - [Bullying works](https://xeiaso.net/blog/2026/bullying-works/) #read#tips
 - [我在杭州吃过的 32 家最好吃的店 - Tw93](https://tw93.fun/2026-12-14/hangzhou-food.html) #read
 - [为什么复杂场景最终还是会长出多个常驻 Agent](https://jolestar.com/why-complex-scenarios-grow-persistent-agents/) #read#agent
