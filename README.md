@@ -1,3 +1,4 @@
+- [Recalculating How We Use WebAssembly](https://sarah.dev/blog/recalculating-how-we-use-webassembly/) #read
 - [AI cyberattacks will be good for software engineers](https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/) #read
 - [Bullying works](https://xeiaso.net/blog/2026/bullying-works/) #read#tips
 - [我在杭州吃过的 32 家最好吃的店 - Tw93](https://tw93.fun/2026-12-14/hangzhou-food.html) #read
