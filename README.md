@@ -1,3 +1,4 @@
+- [Variable Tab Widths in Pure CSS](https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/) #read#hack
 - [The jalopy developer](https://www.allthingsdistributed.com/2026/12/the-jalopy-developer.html) #read
 - [Recalculating How We Use WebAssembly](https://sarah.dev/blog/recalculating-how-we-use-webassembly/) #read
 - [AI cyberattacks will be good for software engineers](https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/) #read
