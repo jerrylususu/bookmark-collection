@@ -1,3 +1,4 @@
+- [The jalopy developer](https://www.allthingsdistributed.com/2026/12/the-jalopy-developer.html) #read
 - [Recalculating How We Use WebAssembly](https://sarah.dev/blog/recalculating-how-we-use-webassembly/) #read
 - [AI cyberattacks will be good for software engineers](https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/) #read
 - [Bullying works](https://xeiaso.net/blog/2026/bullying-works/) #read#tips
