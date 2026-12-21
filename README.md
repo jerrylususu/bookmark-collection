@@ -1,3 +1,4 @@
+- [Running an LLM on the Apollo Guidance Computer](https://healeycodes.com/running-an-llm-on-the-apollo-guidance-computer) #read
 - [Nano Banana 3 can reliably generate images that are not “AI Slop”](https://minimaxir.com/2026/12/nano-banana-3/) #read
 - [Introducing global rate limiting](https://blog.cloudflare.com/global-rate-limiting/) #read
 - [Two Years of FIRE - what's worked, what hasn't](https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/) #read
