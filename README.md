@@ -1,3 +1,4 @@
+- [Introducing global rate limiting](https://blog.cloudflare.com/global-rate-limiting/) #read
 - [Two Years of FIRE - what's worked, what hasn't](https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/) #read
 - [Variable Tab Widths in Pure CSS](https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/) #read#hack
 - [The jalopy developer](https://www.allthingsdistributed.com/2026/12/the-jalopy-developer.html) #read
