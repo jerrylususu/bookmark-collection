@@ -1,3 +1,4 @@
+- [CERNET 国际学术资源访问专用通道 技术架构分析 - Sunset 的重构博客](https://blog.sunmkt.uk/post/scholar-edu-cn-analyze/) #read
 - [Evolving a Coding Font for Astigmatism](https://healeycodes.com/evolving-a-coding-font-for-astigmatism) #read#agent
 - [Running an LLM on the Apollo Guidance Computer](https://healeycodes.com/running-an-llm-on-the-apollo-guidance-computer) #read
 - [Nano Banana 3 can reliably generate images that are not “AI Slop”](https://minimaxir.com/2026/12/nano-banana-3/) #read
