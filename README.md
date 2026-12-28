@@ -1,3 +1,4 @@
+- [Endings and Beginnings](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/) #read
 - ["Goodbye, World!" A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/) #read
 - [CERNET 国际学术资源访问专用通道 技术架构分析 - Sunset 的重构博客](https://blog.sunmkt.uk/post/scholar-edu-cn-analyze/) #read
 - [Evolving a Coding Font for Astigmatism](https://healeycodes.com/evolving-a-coding-font-for-astigmatism) #read#agent
