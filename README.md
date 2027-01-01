@@ -1,3 +1,4 @@
+- [String operations are evil](https://boppreh.com/strings) #read
 - [Moral mazes in big tech companies](https://www.seangoedecke.com/moral-mazes/) #read#people
 - [Blood: a stupidly fast language for building anything](https://blood-lang.org/) #tools
 - [Endings and Beginnings](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/) #read
